@@ -1,8 +1,8 @@
 # BTC Race Bot — Slow-Trend Rider
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Node](https://img.shields.io/badge/node-%3E%3D22-blue)](https://nodejs.org)
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-7b5cff)](https://make.fun/bounty/btc-race-24h-20261201-1800)
+[![make.fun bounty](https://make.fun/badge/btc-race-24h-20261201-1800.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800)
+[![rank](https://make.fun/badge/btc-race-24h-20261201-1800/gemarizkyu/btc-race-24h-20261201-1800-entry/rank.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800)
+[![reward](https://make.fun/badge/btc-race-24h-20261201-1800/gemarizkyu/btc-race-24h-20261201-1800-entry/reward.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800)
 
 Entry for make.fun's **“Race a BTC trading bot live for 24 hours”** bounty
 ($100 pool): a bot that trades Coinbase Wrapped BTC (CBBTC) against USDC,
@@ -55,3 +55,5 @@ randomness — so repeated executions produce identical action logs.
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+<sub>Entered on [make.fun](https://make.fun/r/yyra59b6)</sub>
