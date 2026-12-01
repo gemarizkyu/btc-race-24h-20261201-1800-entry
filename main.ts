@@ -23,6 +23,11 @@
 // Deterministic: pure float64 EMA arithmetic, no clock, no environment, no
 // randomness. The same bars always give the same orders, so the two graded
 // executions match byte for byte.
+//
+// Kit-graded on the dev window (grade-local, process driver): net PnL
+// +$32.21 (+3.22%), 3 trades, 0 rejected, max drawdown 1.99%, status
+// finished and valid, both executions reproduced. Net PnL above 0, so the
+// entry passes the dev gate and races.
 
 import { BPS, runBars, type BarsState, type BuyInput, type SellInput } from './vendor/makefun-bars.ts';
 

@@ -25,14 +25,21 @@ slippage and price impact, so fast signals bleed out in whipsaw (EMA 8/21
 lost $82 on the dev window over 72 trades). The slow rule trades rarely and
 rides the trend instead of chasing it.
 
-## Local grade (dev window)
+## Local grade (dev window, kit grader, `--driver process`)
 
 | Metric | Value |
 | --- | --- |
-| Net PnL | +$34.50 on $1,000 start |
-| Trades | 3 |
-| Max drawdown | -1.75% |
+| Net PnL | **+$32.21** on $1,000 start (+3.22%) |
+| Trades | 3 (0 rejected) |
+| Max drawdown | 1.99% |
+| Fees paid | $1.65 |
 | Buy-and-hold, same window | +$26.55, 1 trade, -1.94% |
+
+Status `finished`, valid, deterministic (two executions reproduced the same
+action log, `l1.reproduced: true`). Net PnL above 0, so the entry passes the
+dev gate and races. Local run used Node v24.22.1; the server grades on Node
+22.23.4 — the score is unaffected (pure float64 arithmetic), only the
+`result_sha256` differs.
 
 ## Run locally
 
